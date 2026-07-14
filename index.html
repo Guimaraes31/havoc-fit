@@ -1,0 +1,440 @@
+<!DOCTYPE html>
+<html lang="pt-BR" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Havoc Fit — Academia premium em Americanópolis com musculação, aulas coletivas e ambiente focado em performance. Agende pelo WhatsApp. Americanópolis, São Paulo.">
+  <meta name="theme-color" content="#0A0A0A">
+  <meta property="og:title" content="Havoc Fit | Americanópolis, SP">
+  <meta property="og:description" content="Treino intenso. Resultado real. Fale conosco pelo WhatsApp.">
+  <meta property="og:type" content="website">
+  <title>Havoc Fit | Americanópolis, São Paulo</title>
+  <script type="application/ld+json">
+  {
+  "@context": "https://schema.org",
+  "@type": "SportsActivityLocation",
+  "name": "Havoc Fit",
+  "description": "Academia premium em Americanópolis com musculação, aulas coletivas e ambiente focado em performance.",
+  "telephone": "+5511958843199",
+  "address": {
+    "@type": "PostalAddress",
+    "addressLocality": "São Paulo",
+    "addressRegion": "SP",
+    "addressCountry": "BR"
+  }
+}
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: { sans: ['Inter', 'system-ui', 'sans-serif'] },
+        }
+      }
+    }
+  </script>
+  <style>
+    html { scroll-padding-top: 5rem; }
+    .hero-overlay {
+      background: linear-gradient(135deg, rgba(0,0,0,0.88) 0%, rgba(0,0,0,0.55) 50%, rgba(0,0,0,0.75) 100%);
+    }
+    .reveal {
+      opacity: 0; transform: translateY(24px);
+      transition: opacity 0.7s ease, transform 0.7s ease;
+    }
+    .reveal.visible { opacity: 1; transform: translateY(0); }
+    .nav-scrolled {
+      background: rgba(10,10,10,0.95) !important;
+      backdrop-filter: blur(12px);
+      border-bottom: 1px solid rgba(255,255,255,0.08);
+    }
+    .accent-glow {
+      box-shadow: 0 0 40px #EF444433;
+    }
+    #mobile-menu.open { transform: translateX(0); }
+    #mobile-overlay.open { opacity: 1; pointer-events: auto; }
+    .wa-pulse {
+      animation: pulse 2s infinite;
+    }
+    @keyframes pulse {
+      0%, 100% { box-shadow: 0 0 0 0 #EF444466; }
+      50% { box-shadow: 0 0 0 12px #EF444400; }
+    }
+  </style>
+</head>
+<body class="bg-[#0A0A0A] text-white font-sans antialiased">
+
+  <!-- NAV -->
+  <header id="navbar" class="fixed top-0 inset-x-0 z-50 bg-transparent transition-all duration-300">
+    <nav class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex items-center justify-between h-16 sm:h-20">
+      <a href="#inicio" class="flex flex-col leading-none group">
+        <span class="text-lg sm:text-xl font-black tracking-tight group-hover:opacity-80 transition-opacity" style="color:#EF4444">HAVOC</span>
+        <span class="text-[10px] tracking-[0.3em] text-neutral-500 uppercase">Americanópolis</span>
+      </a>
+      <ul class="hidden lg:flex items-center gap-8 text-sm font-medium text-neutral-300">
+        <li><a href="#inicio" class="hover:text-white transition-colors">Início</a></li>
+        <li><a href="#sobre" class="hover:text-white transition-colors">Sobre</a></li>
+        <li><a href="#planos" class="hover:text-white transition-colors">Planos</a></li>
+        <li><a href="#estrutura" class="hover:text-white transition-colors">Estrutura</a></li>
+        <li><a href="#galeria" class="hover:text-white transition-colors">Galeria</a></li>
+        <li><a href="#localizacao" class="hover:text-white transition-colors">Local</a></li>
+      </ul>
+      <div class="flex items-center gap-3">
+        <a href="https://wa.me/5511958843199?text=Ol%C3%A1%21%20Gostaria%20de%20saber%20mais%20sobre%20a%20Havoc%20Fit." target="_blank" rel="noopener" class="hidden sm:inline-flex items-center gap-2 px-5 py-2.5 rounded-full text-sm font-semibold text-black transition-all hover:scale-105" style="background:#EF4444">
+          <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.435 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+          WhatsApp
+        </a>
+        <button id="menu-btn" class="lg:hidden w-10 h-10 flex items-center justify-center rounded-lg border border-white/10" aria-label="Menu">
+          <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/></svg>
+        </button>
+      </div>
+    </nav>
+  </header>
+
+  <div id="mobile-overlay" class="fixed inset-0 bg-black/70 z-40 opacity-0 pointer-events-none transition-opacity lg:hidden" onclick="closeMenu()"></div>
+  <div id="mobile-menu" class="fixed top-0 right-0 h-full w-72 bg-[#111] z-50 transform translate-x-full transition-transform lg:hidden border-l border-white/10">
+    <div class="p-6 pt-20 flex flex-col gap-1">
+      <a href="#inicio" onclick="closeMenu()" class="py-3 px-4 text-neutral-300 hover:text-white rounded-lg">Início</a>
+      <a href="#sobre" onclick="closeMenu()" class="py-3 px-4 text-neutral-300 hover:text-white rounded-lg">Sobre</a>
+      <a href="#planos" onclick="closeMenu()" class="py-3 px-4 text-neutral-300 hover:text-white rounded-lg">Planos</a>
+      <a href="#estrutura" onclick="closeMenu()" class="py-3 px-4 text-neutral-300 hover:text-white rounded-lg">Estrutura</a>
+      <a href="#galeria" onclick="closeMenu()" class="py-3 px-4 text-neutral-300 hover:text-white rounded-lg">Galeria</a>
+      <a href="#localizacao" onclick="closeMenu()" class="py-3 px-4 text-neutral-300 hover:text-white rounded-lg">Local</a>
+      <a href="https://wa.me/5511958843199?text=Ol%C3%A1%21%20Gostaria%20de%20saber%20mais%20sobre%20a%20Havoc%20Fit." target="_blank" rel="noopener" class="mt-4 py-3.5 rounded-xl text-center font-semibold text-black" style="background:#EF4444">WhatsApp</a>
+    </div>
+  </div>
+
+  <main>
+    <!-- HERO -->
+    <section id="inicio" class="relative min-h-screen flex items-center overflow-hidden">
+      <div class="absolute inset-0">
+        <img src="https://images.unsplash.com/photo-1534438327276-14e5300c3a48?w=1920&q=80&auto=format&fit=crop" alt="Havoc Fit" class="w-full h-full object-cover" fetchpriority="high">
+        <div class="absolute inset-0 hero-overlay"></div>
+      </div>
+      <div class="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-32 w-full">
+        <div class="max-w-2xl">
+          <span class="inline-block px-4 py-1.5 rounded-full text-xs font-semibold tracking-wider uppercase mb-6 border" style="color:#FCA5A5; border-color:#EF444444; background:#EF444415">Americanópolis · São Paulo</span>
+          <h1 class="text-4xl sm:text-5xl md:text-6xl lg:text-7xl font-black tracking-tight leading-[1.05] mb-6">
+            Treino intenso.<br>
+            <span style="color:#EF4444">Resultado real</span>
+          </h1>
+          <p class="text-neutral-300 text-base sm:text-lg leading-relaxed mb-8 max-w-lg">Academia premium em Americanópolis com musculação, aulas coletivas e ambiente focado em performance.</p>
+          <div class="flex flex-col sm:flex-row gap-3">
+            <a href="https://wa.me/5511958843199?text=Ol%C3%A1%21%20Gostaria%20de%20saber%20mais%20sobre%20a%20Havoc%20Fit." target="_blank" rel="noopener" class="inline-flex items-center justify-center gap-2 px-8 py-4 rounded-full font-bold text-black transition-all hover:scale-105 accent-glow" style="background:#EF4444">
+              <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.435 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+              Falar no WhatsApp
+            </a>
+            <a href="#planos" class="inline-flex items-center justify-center px-8 py-4 rounded-full font-semibold border border-white/20 text-white hover:bg-white/5 transition-all">Ver planos</a>
+          </div>
+        </div>
+      </div>
+      <div class="absolute bottom-8 left-1/2 -translate-x-1/2 flex flex-col items-center gap-2 text-neutral-500 text-xs">
+        <span>Role para explorar</span>
+        <svg class="w-4 h-4 animate-bounce" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-width="2" d="M19 14l-7 7m0 0l-7-7"/></svg>
+      </div>
+    </section>
+
+    <!-- TRUST BAR -->
+    <section class="border-y border-white/5 bg-neutral-900/40">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-6">
+        <div class="grid grid-cols-2 md:grid-cols-4 gap-4 text-center">
+          <div><p class="font-bold text-white text-sm sm:text-base">Zona Sul SP</p><p class="text-xs text-neutral-500">Americanópolis</p></div>
+          <div><p class="font-bold text-white text-sm sm:text-base">WhatsApp</p><p class="text-xs text-neutral-500">Atendimento rápido</p></div>
+          <div><p class="font-bold text-white text-sm sm:text-base">Google Maps</p><p class="text-xs text-neutral-500">Avaliação verificada</p></div>
+          <div><p class="font-bold text-white text-sm sm:text-base">Sem enrolação</p><p class="text-xs text-neutral-500">Fale direto conosco</p></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SOBRE -->
+    <section id="sobre" class="py-20 sm:py-28">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="text-center max-w-2xl mx-auto mb-12 sm:mb-16">
+          <p class="reveal text-xs font-semibold tracking-[0.2em] uppercase mb-3" style="color:#EF4444">Sobre</p>
+          <h2 class="reveal text-3xl sm:text-4xl md:text-5xl font-bold tracking-tight mb-4">Por que escolher a Havoc Fit?</h2>
+          <p class="reveal text-neutral-400 text-sm sm:text-base">Referência em Americanópolis para quem busca qualidade, resultado e atendimento humano.</p>
+        </div>
+        <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-4 sm:gap-5">
+          
+        <div class="bg-neutral-900/50 border border-white/10 rounded-2xl p-6 hover:border-white/20 transition-all">
+          <div class="w-10 h-10 rounded-xl flex items-center justify-center mb-4" style="background:#EF444422">
+            <div class="w-2 h-2 rounded-full" style="background:#EF4444"></div>
+          </div>
+          <h3 class="font-bold text-white mb-2">Estrutura Completa</h3>
+          <p class="text-sm text-neutral-400 leading-relaxed">Equipamentos de ponta e ambiente climatizado.</p>
+        </div>
+        <div class="bg-neutral-900/50 border border-white/10 rounded-2xl p-6 hover:border-white/20 transition-all">
+          <div class="w-10 h-10 rounded-xl flex items-center justify-center mb-4" style="background:#EF444422">
+            <div class="w-2 h-2 rounded-full" style="background:#EF4444"></div>
+          </div>
+          <h3 class="font-bold text-white mb-2">Profissionais</h3>
+          <p class="text-sm text-neutral-400 leading-relaxed">Equipe pronta para orientar seu treino.</p>
+        </div>
+        <div class="bg-neutral-900/50 border border-white/10 rounded-2xl p-6 hover:border-white/20 transition-all">
+          <div class="w-10 h-10 rounded-xl flex items-center justify-center mb-4" style="background:#EF444422">
+            <div class="w-2 h-2 rounded-full" style="background:#EF4444"></div>
+          </div>
+          <h3 class="font-bold text-white mb-2">Aulas Variadas</h3>
+          <p class="text-sm text-neutral-400 leading-relaxed">Grade com modalidades para todos os gostos.</p>
+        </div>
+        <div class="bg-neutral-900/50 border border-white/10 rounded-2xl p-6 hover:border-white/20 transition-all">
+          <div class="w-10 h-10 rounded-xl flex items-center justify-center mb-4" style="background:#EF444422">
+            <div class="w-2 h-2 rounded-full" style="background:#EF4444"></div>
+          </div>
+          <h3 class="font-bold text-white mb-2">Localização</h3>
+          <p class="text-sm text-neutral-400 leading-relaxed">Fácil acesso na Zona Sul de São Paulo.</p>
+        </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PLANOS -->
+    <section id="planos" class="py-20 sm:py-28 bg-neutral-900/30 border-y border-white/5">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="text-center max-w-2xl mx-auto mb-12">
+          <p class="reveal text-xs font-semibold tracking-[0.2em] uppercase mb-3" style="color:#EF4444">Planos</p>
+          <h2 class="reveal text-3xl sm:text-4xl md:text-5xl font-bold tracking-tight mb-4">Escolha o ideal para você</h2>
+          <p class="reveal text-neutral-400 text-sm">Valores e condições sujeitos a confirmação. Consulte pelo WhatsApp.</p>
+        </div>
+        <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-5 sm:gap-6 max-w-5xl mx-auto">
+          
+        <article class="relative bg-neutral-900/80 border border-white/10 rounded-2xl p-6 flex flex-col hover:border-white/20 transition-all">
+          
+          <p class="text-xs font-semibold tracking-widest uppercase mb-2" style="color:#EF4444">Mensal</p>
+          <p class="text-2xl font-extrabold text-white mb-1">Flexível</p>
+          <p class="text-xs text-neutral-500 mb-5">Ideal para começar</p>
+          <ul class="space-y-2.5 flex-grow mb-6"><li class="flex gap-2 text-sm text-neutral-300"><span style="color:#EF4444">✓</span>Acesso à musculação</li><li class="flex gap-2 text-sm text-neutral-300"><span style="color:#EF4444">✓</span>Horários comerciais</li><li class="flex gap-2 text-sm text-neutral-300"><span style="color:#EF4444">✓</span>Sem fidelidade longa</li></ul>
+          <a href="https://wa.me/5511958843199?text=Ol%C3%A1%21%20Quero%20me%20matricular%20na%20Havoc%20Fit." target="_blank" rel="noopener" class="block text-center py-3.5 rounded-xl font-semibold text-sm text-black transition-transform hover:scale-[1.02]" style="background:#EF4444">Consultar no WhatsApp</a>
+        </article>
+        <article class="relative bg-neutral-900/80 border border-white/10 rounded-2xl p-6 flex flex-col hover:border-white/20 transition-all ring-2 ring-offset-2 ring-offset-[#0A0A0A]" style="ring-color:#EF4444">
+          <span class="absolute -top-3 left-1/2 -translate-x-1/2 px-3 py-1 rounded-full text-xs font-bold text-black" style="background:#EF4444">Mais popular</span>
+          <p class="text-xs font-semibold tracking-widest uppercase mb-2" style="color:#EF4444">Trimestral</p>
+          <p class="text-2xl font-extrabold text-white mb-1">Mais popular</p>
+          <p class="text-xs text-neutral-500 mb-5">Melhor custo-benefício</p>
+          <ul class="space-y-2.5 flex-grow mb-6"><li class="flex gap-2 text-sm text-neutral-300"><span style="color:#EF4444">✓</span>Musculação + aulas*</li><li class="flex gap-2 text-sm text-neutral-300"><span style="color:#EF4444">✓</span>Desconto no período</li><li class="flex gap-2 text-sm text-neutral-300"><span style="color:#EF4444">✓</span>Avaliação física*</li></ul>
+          <a href="https://wa.me/5511958843199?text=Ol%C3%A1%21%20Quero%20me%20matricular%20na%20Havoc%20Fit." target="_blank" rel="noopener" class="block text-center py-3.5 rounded-xl font-semibold text-sm text-black transition-transform hover:scale-[1.02]" style="background:#EF4444">Consultar no WhatsApp</a>
+        </article>
+        <article class="relative bg-neutral-900/80 border border-white/10 rounded-2xl p-6 flex flex-col hover:border-white/20 transition-all">
+          
+          <p class="text-xs font-semibold tracking-widest uppercase mb-2" style="color:#EF4444">Anual</p>
+          <p class="text-2xl font-extrabold text-white mb-1">Máximo valor</p>
+          <p class="text-xs text-neutral-500 mb-5">Compromisso com resultado</p>
+          <ul class="space-y-2.5 flex-grow mb-6"><li class="flex gap-2 text-sm text-neutral-300"><span style="color:#EF4444">✓</span>Todos os benefícios*</li><li class="flex gap-2 text-sm text-neutral-300"><span style="color:#EF4444">✓</span>Melhor preço mensal</li><li class="flex gap-2 text-sm text-neutral-300"><span style="color:#EF4444">✓</span>Prioridade em aulas*</li></ul>
+          <a href="https://wa.me/5511958843199?text=Ol%C3%A1%21%20Quero%20me%20matricular%20na%20Havoc%20Fit." target="_blank" rel="noopener" class="block text-center py-3.5 rounded-xl font-semibold text-sm text-black transition-transform hover:scale-[1.02]" style="background:#EF4444">Consultar no WhatsApp</a>
+        </article>
+        </div>
+        <p class="text-center text-xs text-neutral-500 mt-6">*Itens com asterisco conforme disponibilidade — confirme com a equipe.</p>
+      </div>
+    </section>
+
+    <!-- ESTRUTURA -->
+    <section id="estrutura" class="py-20 sm:py-28">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="flex flex-col md:flex-row md:items-end md:justify-between gap-4 mb-10">
+          <div>
+            <p class="reveal text-xs font-semibold tracking-[0.2em] uppercase mb-3" style="color:#EF4444">Estrutura</p>
+            <h2 class="reveal text-3xl sm:text-4xl font-bold tracking-tight">Ambiente pensado para performance</h2>
+          </div>
+          <a href="https://wa.me/5511958843199?text=Ol%C3%A1%21%20Gostaria%20de%20agendar%20uma%20visita%20na%20Havoc%20Fit." target="_blank" rel="noopener" class="reveal inline-flex items-center justify-center px-6 py-3 rounded-full border border-white/20 text-sm font-semibold hover:bg-white/5 transition-all self-start">Agendar visita</a>
+        </div>
+        <div class="grid sm:grid-cols-2 gap-5">
+          
+        <article class="group bg-neutral-900/60 border border-white/10 rounded-2xl overflow-hidden hover:border-white/20 transition-all">
+          <div class="aspect-[16/10] overflow-hidden">
+            <img src="https://images.unsplash.com/photo-1534438327276-14e5300c3a48?w=800&q=80&auto=format&fit=crop" alt="Musculação — Havoc Fit" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" loading="lazy">
+          </div>
+          <div class="p-5">
+            <h3 class="font-bold text-white mb-2">Musculação</h3>
+            <p class="text-sm text-neutral-400 leading-relaxed">Equipamentos modernos para treino de força e hipertrofia.</p>
+          </div>
+        </article>
+        <article class="group bg-neutral-900/60 border border-white/10 rounded-2xl overflow-hidden hover:border-white/20 transition-all">
+          <div class="aspect-[16/10] overflow-hidden">
+            <img src="https://images.unsplash.com/photo-1576678927484-cc907957088c?w=800&q=80&auto=format&fit=crop" alt="Aulas Coletivas — Havoc Fit" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" loading="lazy">
+          </div>
+          <div class="p-5">
+            <h3 class="font-bold text-white mb-2">Aulas Coletivas</h3>
+            <p class="text-sm text-neutral-400 leading-relaxed">Funcional, spinning, dança e muito mais na grade semanal.</p>
+          </div>
+        </article>
+        <article class="group bg-neutral-900/60 border border-white/10 rounded-2xl overflow-hidden hover:border-white/20 transition-all">
+          <div class="aspect-[16/10] overflow-hidden">
+            <img src="https://images.unsplash.com/photo-1583454110551-21f2fa2afe61?w=800&q=80&auto=format&fit=crop" alt="Vestiários — Havoc Fit" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" loading="lazy">
+          </div>
+          <div class="p-5">
+            <h3 class="font-bold text-white mb-2">Vestiários</h3>
+            <p class="text-sm text-neutral-400 leading-relaxed">Ambiente limpo e organizado para seu conforto pós-treino.</p>
+          </div>
+        </article>
+        <article class="group bg-neutral-900/60 border border-white/10 rounded-2xl overflow-hidden hover:border-white/20 transition-all">
+          <div class="aspect-[16/10] overflow-hidden">
+            <img src="https://images.unsplash.com/photo-1540497077202-7bf8a69ad5ad?w=800&q=80&auto=format&fit=crop" alt="Avaliação Física — Havoc Fit" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" loading="lazy">
+          </div>
+          <div class="p-5">
+            <h3 class="font-bold text-white mb-2">Avaliação Física</h3>
+            <p class="text-sm text-neutral-400 leading-relaxed">Acompanhamento para evoluir com segurança e método.</p>
+          </div>
+        </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- GALERIA -->
+    <section id="galeria" class="py-20 sm:py-28 bg-neutral-900/30 border-y border-white/5">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="text-center max-w-2xl mx-auto mb-12">
+          <p class="reveal text-xs font-semibold tracking-[0.2em] uppercase mb-3" style="color:#EF4444">Galeria</p>
+          <h2 class="reveal text-3xl sm:text-4xl font-bold tracking-tight">Conheça o espaço</h2>
+        </div>
+        <div class="grid grid-cols-2 md:grid-cols-3 gap-3 sm:gap-4">
+          
+        <div class="gallery-item relative aspect-square rounded-2xl overflow-hidden border border-white/10 group">
+          <img src="https://images.unsplash.com/photo-1534438327276-14e5300c3a48?w=800&q=80&auto=format&fit=crop" alt="Galeria Havoc Fit — foto 1" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500" loading="lazy">
+          <div class="absolute inset-0 bg-gradient-to-t from-black/70 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity flex items-end p-4">
+            <span class="text-sm font-medium text-white">Havoc · Americanópolis</span>
+          </div>
+        </div>
+        <div class="gallery-item relative aspect-square rounded-2xl overflow-hidden border border-white/10 group">
+          <img src="https://images.unsplash.com/photo-1576678927484-cc907957088c?w=800&q=80&auto=format&fit=crop" alt="Galeria Havoc Fit — foto 2" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500" loading="lazy">
+          <div class="absolute inset-0 bg-gradient-to-t from-black/70 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity flex items-end p-4">
+            <span class="text-sm font-medium text-white">Havoc · Americanópolis</span>
+          </div>
+        </div>
+        <div class="gallery-item relative aspect-square rounded-2xl overflow-hidden border border-white/10 group">
+          <img src="https://images.unsplash.com/photo-1583454110551-21f2fa2afe61?w=800&q=80&auto=format&fit=crop" alt="Galeria Havoc Fit — foto 3" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500" loading="lazy">
+          <div class="absolute inset-0 bg-gradient-to-t from-black/70 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity flex items-end p-4">
+            <span class="text-sm font-medium text-white">Havoc · Americanópolis</span>
+          </div>
+        </div>
+        <div class="gallery-item relative aspect-square rounded-2xl overflow-hidden border border-white/10 group">
+          <img src="https://images.unsplash.com/photo-1540497077202-7bf8a69ad5ad?w=800&q=80&auto=format&fit=crop" alt="Galeria Havoc Fit — foto 4" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500" loading="lazy">
+          <div class="absolute inset-0 bg-gradient-to-t from-black/70 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity flex items-end p-4">
+            <span class="text-sm font-medium text-white">Havoc · Americanópolis</span>
+          </div>
+        </div>
+        <div class="gallery-item relative aspect-square rounded-2xl overflow-hidden border border-white/10 group">
+          <img src="https://images.unsplash.com/photo-1517836357463-d25dfeac3438?w=800&q=80&auto=format&fit=crop" alt="Galeria Havoc Fit — foto 5" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500" loading="lazy">
+          <div class="absolute inset-0 bg-gradient-to-t from-black/70 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity flex items-end p-4">
+            <span class="text-sm font-medium text-white">Havoc · Americanópolis</span>
+          </div>
+        </div>
+        <div class="gallery-item relative aspect-square rounded-2xl overflow-hidden border border-white/10 group">
+          <img src="https://images.unsplash.com/photo-1571902943202-507ec2618e8f?w=800&q=80&auto=format&fit=crop" alt="Galeria Havoc Fit — foto 6" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500" loading="lazy">
+          <div class="absolute inset-0 bg-gradient-to-t from-black/70 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity flex items-end p-4">
+            <span class="text-sm font-medium text-white">Havoc · Americanópolis</span>
+          </div>
+        </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- LOCALIZAÇÃO -->
+    <section id="localizacao" class="py-20 sm:py-28">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="grid lg:grid-cols-2 gap-8 lg:gap-12">
+          <div>
+            <p class="reveal text-xs font-semibold tracking-[0.2em] uppercase mb-3" style="color:#EF4444">Localização</p>
+            <h2 class="reveal text-3xl sm:text-4xl font-bold tracking-tight mb-5">Venha nos visitar</h2>
+            <p class="reveal text-neutral-300 text-lg font-semibold mb-1">Havoc Fit</p>
+            <p class="reveal text-neutral-400 mb-6">Americanópolis — São Paulo, SP</p>
+            <div class="reveal flex flex-col sm:flex-row gap-3 mb-6">
+              <a href="https://www.google.com/maps/search/?api=1&query=Havoc+Fit+Americanópolis" target="_blank" rel="noopener" class="inline-flex items-center justify-center gap-2 px-6 py-3.5 rounded-xl font-semibold text-sm text-black" style="background:#EF4444">Abrir no Google Maps</a>
+              <a href="https://wa.me/5511958843199?text=Ol%C3%A1%21%20Gostaria%20de%20saber%20mais%20sobre%20a%20Havoc%20Fit." target="_blank" rel="noopener" class="inline-flex items-center justify-center px-6 py-3.5 rounded-xl font-semibold text-sm border border-white/20 hover:bg-white/5 transition-all">Tirar dúvida</a>
+            </div>
+            <a href="tel:+5511958843199" class="reveal text-neutral-400 hover:text-white transition-colors text-sm">(11) 95884-3199</a>
+          </div>
+          <div class="reveal rounded-2xl overflow-hidden border border-white/10 min-h-[280px] lg:min-h-[360px]">
+            <iframe title="Mapa Havoc Fit" src="https://maps.google.com/maps?q=Havoc+Fit+American%C3%B3polis+S%C3%A3o+Paulo&t=&z=15&ie=UTF8&iwloc=&output=embed" class="w-full h-full min-h-[280px] lg:min-h-[360px]" style="border:0" allowfullscreen loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- GOOGLE REVIEW -->
+    <section class="py-12 border-y border-white/5 bg-neutral-900/20">
+      <div class="max-w-xl mx-auto px-4 text-center">
+        <p class="text-neutral-400 text-sm mb-3">Confira avaliações reais de quem já visitou</p>
+        <a href="https://www.google.com/maps/search/?api=1&query=Havoc+Fit+Americanópolis" target="_blank" rel="noopener" class="inline-flex items-center gap-2 px-6 py-3 rounded-full border border-white/15 text-sm font-medium hover:border-white/30 transition-all">
+          <svg class="w-5 h-5" viewBox="0 0 24 24" fill="currentColor"><path d="M22.56 12.25c0-.78-.07-1.53-.2-2.25H12v4.26h5.92a5.06 5.06 0 01-2.2 3.32v2.77h3.57c2.08-1.92 3.28-4.74 3.28-8.1z" fill="#4285F4"/><path d="M12 23c2.97 0 5.46-.98 7.28-2.66l-3.57-2.77c-.98.66-2.23 1.06-3.71 1.06-2.86 0-5.29-1.93-6.16-4.53H2.18v2.84C3.99 20.53 7.7 23 12 23z" fill="#34A853"/><path d="M5.84 14.09c-.22-.66-.35-1.36-.35-2.09s.13-1.43.35-2.09V7.07H2.18C1.43 8.55 1 10.22 1 12s.43 3.45 1.18 4.93l2.85-2.22.81-.62z" fill="#FBBC05"/><path d="M12 5.38c1.62 0 3.06.56 4.21 1.64l3.15-3.15C17.45 2.09 14.97 1 12 1 7.7 1 3.99 3.47 2.18 7.07l3.66 2.84c.87-2.6 3.3-4.53 6.16-4.53z" fill="#EA4335"/></svg>
+          Ver avaliação no Google
+        </a>
+      </div>
+    </section>
+
+    <!-- CTA FINAL -->
+    <section id="cta" class="py-20 sm:py-28 relative overflow-hidden">
+      <div class="absolute inset-0 opacity-20" style="background: radial-gradient(ellipse at center, #EF444444 0%, transparent 70%)"></div>
+      <div class="relative max-w-3xl mx-auto px-4 sm:px-6 text-center">
+        <h2 class="reveal text-3xl sm:text-4xl md:text-5xl font-extrabold tracking-tight mb-4">
+          Pronto para começar<br><span style="color:#EF4444">sua transformação?</span>
+        </h2>
+        <p class="reveal text-neutral-400 text-base sm:text-lg mb-8">Fale com a equipe da Havoc Fit agora pelo WhatsApp. Resposta rápida, sem burocracia.</p>
+        <div class="reveal flex flex-col sm:flex-row items-center justify-center gap-3">
+          <a href="https://wa.me/5511958843199?text=Ol%C3%A1%21%20Gostaria%20de%20saber%20mais%20sobre%20a%20Havoc%20Fit." target="_blank" rel="noopener" class="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-10 py-4 rounded-full font-bold text-black transition-all hover:scale-105" style="background:#EF4444">
+            <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.435 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+            Chamar no WhatsApp
+          </a>
+          <a href="https://wa.me/5511958843199?text=Ol%C3%A1%21%20Quero%20agendar%20uma%20avalia%C3%A7%C3%A3o%20na%20Havoc%20Fit." target="_blank" rel="noopener" class="w-full sm:w-auto inline-flex items-center justify-center px-8 py-4 rounded-full font-semibold border border-white/20 hover:bg-white/5 transition-all">Agendar avaliação</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="py-10 border-t border-white/5 bg-neutral-900/50">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex flex-col md:flex-row items-center justify-between gap-6">
+        <div class="text-center md:text-left">
+          <p class="font-bold text-lg" style="color:#EF4444">Havoc Fit</p>
+          <p class="text-sm text-neutral-500 mt-1">Americanópolis · São Paulo, SP</p>
+          <a href="tel:+5511958843199" class="text-sm text-neutral-400 hover:text-white transition-colors mt-1 inline-block">(11) 95884-3199</a>
+        </div>
+        <div class="flex flex-wrap items-center justify-center gap-6 text-sm text-neutral-400">
+          <a href="#planos" class="hover:text-white transition-colors">Planos</a>
+          <a href="#localizacao" class="hover:text-white transition-colors">Local</a>
+          <a href="https://www.google.com/maps/search/?api=1&query=Havoc+Fit+Americanópolis" target="_blank" rel="noopener" class="hover:text-white transition-colors">Google Maps</a>
+          <a href="https://wa.me/5511958843199?text=Ol%C3%A1%21%20Gostaria%20de%20saber%20mais%20sobre%20a%20Havoc%20Fit." target="_blank" rel="noopener" class="hover:text-white transition-colors">WhatsApp</a>
+        </div>
+      </div>
+      <p class="text-center text-xs text-neutral-600 mt-8 pt-6 border-t border-white/5">&copy; 2026 Havoc Fit. Site por NG Company.</p>
+    </div>
+  </footer>
+
+  <!-- WhatsApp Float -->
+  <a href="https://wa.me/5511958843199?text=Ol%C3%A1%21%20Gostaria%20de%20saber%20mais%20sobre%20a%20Havoc%20Fit." target="_blank" rel="noopener" id="wa-float" class="fixed bottom-5 right-5 z-50 w-14 h-14 sm:w-16 sm:h-16 rounded-full flex items-center justify-center text-black wa-pulse transition-transform hover:scale-110" style="background:#EF4444" aria-label="WhatsApp">
+    <svg class="w-7 h-7 sm:w-8 sm:h-8" fill="currentColor" viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.435 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+  </a>
+
+  <script>
+    const navbar = document.getElementById('navbar');
+    const menuBtn = document.getElementById('menu-btn');
+    const mobileMenu = document.getElementById('mobile-menu');
+    const mobileOverlay = document.getElementById('mobile-overlay');
+
+    window.addEventListener('scroll', () => {
+      navbar.classList.toggle('nav-scrolled', window.scrollY > 40);
+    });
+
+    function openMenu() {
+      mobileMenu.classList.add('open');
+      mobileOverlay.classList.add('open');
+    }
+    function closeMenu() {
+      mobileMenu.classList.remove('open');
+      mobileOverlay.classList.remove('open');
+    }
+    menuBtn.addEventListener('click', () => {
+      mobileMenu.classList.contains('open') ? closeMenu() : openMenu();
+    });
+
+    const reveals = document.querySelectorAll('.reveal');
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach(e => { if (e.isIntersecting) e.target.classList.add('visible'); });
+    }, { threshold: 0.1, rootMargin: '0px 0px -40px 0px' });
+    reveals.forEach(el => observer.observe(el));
+  </script>
+</body>
+</html>
